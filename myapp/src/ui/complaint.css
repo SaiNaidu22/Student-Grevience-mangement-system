@@ -23,7 +23,7 @@ input{
 .come {
    display: flex;
    flex-direction: column;
-    background-image: url('C:\Users\N SAIMANIKANTA\Downloads\minimal-product-backdrop-gray_53876-147756.avif');
+    /* background-image: url('C:\Users\N SAIMANIKANTA\Downloads\minimal-product-backdrop-gray_53876-147756.avif'); */
     padding: 20px;
     background-color: #f2f2f2;
     border: 1px solid #ccc;
@@ -41,7 +41,7 @@ input{
   }
   
    input[type="nu"],
-  input[type="number"], 
+  /* input[type="number"],  */
   textarea {
     width: 100%;
     padding: 10px;

@@ -54,7 +54,7 @@ const Login=()=>{
         <button type="button" onClick={submit}>Login</button>
       
       <p>Don't have an accout?<Link to='/register' className="link">Register</Link></p>
-      <p>login as a admin<Link to='/adminlogin' className='link'>Admin</Link></p>
+      <p>login as a admin?<Link to='/adminlogin' className='link'>Admin</Link></p>
        
       
   </div>

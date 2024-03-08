@@ -1,5 +1,5 @@
 .body1{
-     background-image:url('https://thumbs.dreamstime.com/z/multiexposure-construction-industrial-background-shadow-project-engineers-workers-overlay-silhouette-site-178949527.jpg?w=992');
+     background-image:url('c:\Users\N SAIMANIKANTA\Downloads\4893763.jpg');
      height: 40.3em;  
      background-attachment: fixed;
     background-size: cover; 
@@ -19,14 +19,14 @@
 .box1{
      background-color: rgb(233, 238, 239);
      height: 28em;
-     width: 40em;
+     width: 25em;
      position: fixed;
      display: flex;
      flex-direction: column;
      border-style:solid;
-     border-color: rgb(11, 59, 22);
+     border-color: rgb(76, 117, 230);
      border-radius: 2em;
-     border-width: 0.3em;
+     border-width: 0.2em;
      opacity: 0.7;
      
      
@@ -36,12 +36,18 @@
     
 }
 
-input{
+.box1 input{
      background-color: cornsilk;
-     border-color: rgb(34, 20, 23);
-     border-style:none;
-     justify-content: space-around;
-}
+     border: none;
+     border-radius: 12px;
+     justify-content: space-around; /* Assuming this is for a flex container */
+     height: 35px; /* Adjust the height value as needed */
+     border-style:solid;
+     border-color: rgb(9, 188, 194);
+     border-radius: 2em;
+     border-width: 0.1em;
+ }
+ 
 .button{
      background-color: rgb(222, 94, 94);
      justify-content: space-around;

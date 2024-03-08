@@ -1,5 +1,5 @@
 .body{
-    background-image:url('https://thumbs.dreamstime.com/z/multiexposure-construction-industrial-background-shadow-project-engineers-workers-overlay-silhouette-site-178949527.jpg?w=992');
+    background-image:url('c:\Users\N SAIMANIKANTA\Downloads\std.png');
       height: 40.3em;  
      background-attachment: fixed;
     background-size: cover; 
@@ -21,11 +21,11 @@
 .box2{
     background-color: rgb(233, 238, 239);
     height: 28em;
-    width: 40em; 
+    width: 25em; 
     display: flex;
     flex-direction: column;
     border-style:solid;
-    border-color: rgb(11, 59, 22);
+    border-color: rgb(230, 148, 185);
     border-radius: 2em;
     border-width: 0.3em;
     opacity: 0.7;
@@ -36,9 +36,16 @@
     
 }
 .box2 input{
-    width: 35%;
-    border-radius:  4px;
-border: none;
+    background-color: cornsilk;
+    border: none;
+    border-radius: 12px;
+    justify-content: space-around; /* Assuming this is for a flex container */
+    height: 35px; /* Adjust the height value as needed */
+    border-style:solid;
+    border-color: rgb(230, 148, 185);
+    border-radius: 2em;
+    border-width: 0.1em;
+    
 
 }
 .box2 input:focus{
@@ -64,4 +71,17 @@ border: none;
 
 .link{
     text-decoration: none;
+}
+.box2 button {
+    background-color: rgb(230, 148, 185);
+    border: none;
+    border-radius: 8px; /* Rounded corners */
+    padding: 10px 20px; /* Adjust padding as needed */
+    color: white; /* Text color */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    outline: none; /* Remove outline on focus */
+}
+
+button:hover {
+    background-color: palevioletred;
 }
